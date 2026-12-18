@@ -1,0 +1,15 @@
+/* Only local CSS; no third-party requests. */
+.consent-panel[hidden]{display:none!important}
+.consent-panel{position:fixed;z-index:1000;bottom:0;left:0;right:0;background:#fff;color:#2b0003;border-top:4px solid #4d0006;box-shadow:0 -8px 28px #0005;font:16px/1.45 system-ui,sans-serif;max-height:85vh;overflow:auto}
+.consent-inner{max-width:900px;margin:auto;padding:1rem 1.25rem 1.2rem}
+.consent-panel h2{font:700 1.35rem/1.2 system-ui,sans-serif;text-transform:none;letter-spacing:0;margin-bottom:.5rem;color:#4d0006}
+.consent-panel p{margin:.4rem 0 .75rem;font-size:.95rem}
+.consent-panel a{color:#4d0006;text-decoration:underline}
+.consent-select{display:flex;gap:.65rem;align-items:center;background:#f8eff0;border:1px solid #d2adb1;border-radius:6px;padding:.7rem;margin:.7rem 0}
+.consent-select input{width:1.25rem;height:1.25rem;accent-color:#4d0006;flex-shrink:0}
+.consent-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.consent-actions button{font:600 .96rem/1.25 system-ui,sans-serif;cursor:pointer;min-height:44px;padding:.7rem .9rem;border-radius:6px;border:2px solid #4d0006;color:#4d0006;background:white;flex:1 1 190px}
+.consent-actions button:hover{background:#f6e9ea}
+.consent-actions button:focus-visible,.consent-select input:focus-visible,#consent-open:focus-visible{outline:3px solid #215db6;outline-offset:3px}
+#consent-open{border:1px solid currentColor;border-radius:4px;background:transparent;color:inherit;cursor:pointer;padding:.35rem .6rem;font:inherit}
+@media(max-width:480px){.consent-inner{padding:.8rem}.consent-actions{gap:.4rem}.consent-actions button{flex:1 1 140px}}
